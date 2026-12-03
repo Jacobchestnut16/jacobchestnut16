@@ -16,15 +16,15 @@ Here are some ideas to get you started:
 # About Me:
 - I have a degree in computer systems info tech from the university of pittsburgh
 - I am exploring different types of opensource solutions, and looking to expand some of the projects
-
+<!--
 # Current Projects:
 
 - [Jelly-Stat](https://github.com/Jacobchestnut16/Jelly-Stat)
-<!--
-- [Crypto Wallet Manager](https://github.com/Jacobchestnut16/Wallets)
--->
-- [Web-DLP-Down-z](https://github.com/Jacobchestnut16/Web-dlp-down-z)
 
+- [Crypto Wallet Manager](https://github.com/Jacobchestnut16/Wallets)
+
+- [Web-DLP-Down-z](https://github.com/Jacobchestnut16/Web-dlp-down-z)
+-->
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Jacob-chestnut-a4aaa8375) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:jchestnut@chestnutsprogramming.com)
